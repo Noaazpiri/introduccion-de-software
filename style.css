@@ -1,0 +1,107 @@
+html, body {
+    height: 100%;
+}
+
+body{
+    background-color: rgb(137, 140, 139);
+    background-image: url("imagenes/phasmo\ background.png");
+    background-blend-mode:soft-light;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+   font-family: 'Caveat', sans-serif;
+   font-size: 20px;
+
+}
+h2{
+
+text-align: center;
+
+}
+.titulo{
+width: 800px;
+margin:auto
+
+
+
+}
+p{
+font-size: 25px;
+
+}
+h1{
+     background-image: url("https://i.imgur.com/brUWQh0.png");
+}
+main{
+    background-color: rgba(182, 180, 180, 0.544);
+
+    width: 80vw;
+    margin: auto;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+}
+div{
+text-align: center;
+color:black
+
+}
+div{
+font-size: 25px;
+
+}
+
+#link-steam a {
+      display: inline-block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+border-radius: 6px;
+margin-top: 20px;
+
+
+}
+#link-steam a:hover{
+background-color: rgb(63, 8, 8);
+
+
+}
+#requisitos{
+background-color:rgba(55, 54, 54, 0.46);
+margin-bottom: 50px;
+
+}
+#app-diario a{
+
+    display: inline-block;
+    background-color: rgb(63, 8, 8);
+    color: rgb(162, 124, 124);
+    text-decoration: none;
+    padding: 8px 16px;
+border-radius: 6px;
+margin-top: 20px
+
+
+}
+
+#app-diario a:hover{
+background-color: black;
+
+}
+.grid-fantasmas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.grid-fantasmas img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
